@@ -1,0 +1,46 @@
+{
+  "info": {
+    "_postman_id": "d721a9cf-2e50-4bf0-bd99-31f193b41874",
+    "name": "Job Application API - Odoo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "33273154"
+  },
+  "item": [
+    {
+      "name": "POST - Submit Job Application",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"jsonrpc\": \"2.0\",\r\n    \"method\": \"call\",\r\n    \"params\": {\r\n        \"name\": \"Budi Santoso\",\r\n        \"email\": \"budi@mail.com\",\r\n        \"phone\": \"08123456789\",\r\n        \"job_id\": 1,\r\n        \"cover_letter\": \"Saya tertarik dengan posisi ini\"\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8069/api/job/apply",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8069",
+          "path": [
+            "api",
+            "job",
+            "apply"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
